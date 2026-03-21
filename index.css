@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    background-color: #f9fafb;
+    margin: 0;
+  }
+}
+
+@layer theme {
+  :root {
+    --color-ucm-maroon: #9d2235;
+    --color-ucm-maroon-hover: #801c2b;
+  }
+}

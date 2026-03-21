@@ -1,0 +1,5 @@
+{
+  "name": "Gestión de Convenios UCM",
+  "description": "Plataforma institucional para la gestión y seguimiento de convenios de la Universidad Complutense de Madrid, con perfiles de detalle, búsqueda avanzada y control económico.",
+  "requestFramePermissions": []
+}

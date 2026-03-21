@@ -1,0 +1,888 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\PdfPreviewModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\PdfPreviewModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewUserModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\NewUserModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewTemplateModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\NewTemplateModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\NewEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewEntityContactModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\NewEntityContactModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewConventionTypeModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\NewConventionTypeModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewBankAccountModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\NewBankAccountModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\MasterDataDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\MasterDataDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\LandingSearch.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\LandingSearch.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\InternalEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\InternalEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\Header.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Header.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ExternalEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ExternalEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ExportAsientosModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ExportAsientosModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteUserModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteUserModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteTemplateModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteTemplateModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeletePlazoModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeletePlazoModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteMemberModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteMemberModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteMasterDataModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteMasterDataModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteLinkingModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteLinkingModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteExternalEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteExternalEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteEntityModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteConventionTypeModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteConventionTypeModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAsientoModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteAsientoModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAportacionModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteAportacionModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAlarmModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteAlarmModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAdendaModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\DeleteAdendaModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\Dashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Dashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ConvenioDetail.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ConvenioDetail.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ConfigView.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ConfigView.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AssociateContactModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AssociateContactModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AsientoDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AsientoDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AportacionDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AportacionDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AlarmDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AlarmDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AdvancedSearch.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AdvancedSearch.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AdendaDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AdendaDetailModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AddMemberCommissionModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AddMemberCommissionModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AddLinkingModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\AddLinkingModal.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\postcss.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:postcss.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\services\\convenio.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\convenio.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\store\\useConvenioStore.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\store\\useConvenioStore.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\routes\\router.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\routes\\router.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:618693198:0:{13143d73-808b-4a2f-bebb-ccbe9c93fe37}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PdfPreviewModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\PdfPreviewModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\PdfPreviewModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\PdfPreviewModal.tsx",
+              "RelativeToolTip": "src\\components\\PdfPreviewModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:47:18.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NewUserModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewUserModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\NewUserModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewUserModal.tsx",
+              "RelativeToolTip": "src\\components\\NewUserModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:47:16.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewTemplateModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewTemplateModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\NewTemplateModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewTemplateModal.tsx",
+              "RelativeToolTip": "src\\components\\NewTemplateModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:47:14.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewEntityModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewEntityModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\NewEntityModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewEntityModal.tsx",
+              "RelativeToolTip": "src\\components\\NewEntityModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:47:11.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NewEntityContactModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewEntityContactModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\NewEntityContactModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewEntityContactModal.tsx",
+              "RelativeToolTip": "src\\components\\NewEntityContactModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:47:07.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NewConventionTypeModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewConventionTypeModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\NewConventionTypeModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewConventionTypeModal.tsx",
+              "RelativeToolTip": "src\\components\\NewConventionTypeModal.tsx",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:47.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewBankAccountModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewBankAccountModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\NewBankAccountModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\NewBankAccountModal.tsx",
+              "RelativeToolTip": "src\\components\\NewBankAccountModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:46.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MasterDataDetailModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\MasterDataDetailModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\MasterDataDetailModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\MasterDataDetailModal.tsx",
+              "RelativeToolTip": "src\\components\\MasterDataDetailModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:44.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InternalEntityModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\InternalEntityModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\InternalEntityModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\InternalEntityModal.tsx",
+              "RelativeToolTip": "src\\components\\InternalEntityModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:36.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Header.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\Header.tsx",
+              "RelativeDocumentMoniker": "src\\components\\Header.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\Header.tsx",
+              "RelativeToolTip": "src\\components\\Header.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:35.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExternalEntityModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ExternalEntityModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ExternalEntityModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ExternalEntityModal.tsx",
+              "RelativeToolTip": "src\\components\\ExternalEntityModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:33.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExportAsientosModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ExportAsientosModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ExportAsientosModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ExportAsientosModal.tsx",
+              "RelativeToolTip": "src\\components\\ExportAsientosModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:30.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteUserModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteUserModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteUserModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteUserModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteUserModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:29.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeleteTemplateModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteTemplateModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteTemplateModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteTemplateModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteTemplateModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:28.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeletePlazoModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeletePlazoModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeletePlazoModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeletePlazoModal.tsx",
+              "RelativeToolTip": "src\\components\\DeletePlazoModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:26.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeleteMemberModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteMemberModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteMemberModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteMemberModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteMemberModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:25.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteMasterDataModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteMasterDataModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteMasterDataModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteMasterDataModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteMasterDataModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:23.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeleteLinkingModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteLinkingModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteLinkingModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteLinkingModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteLinkingModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:22.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DeleteExternalEntityModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteExternalEntityModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteExternalEntityModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteExternalEntityModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteExternalEntityModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:20.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeleteEntityModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteEntityModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteEntityModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteEntityModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteEntityModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:18.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DeleteConventionTypeModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteConventionTypeModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteConventionTypeModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteConventionTypeModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteConventionTypeModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:16.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeleteAsientoModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAsientoModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteAsientoModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAsientoModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteAsientoModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:15.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DeleteAportacionModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAportacionModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteAportacionModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAportacionModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteAportacionModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:12.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DeleteAlarmModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAlarmModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteAlarmModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAlarmModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteAlarmModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:11.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeleteAdendaModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAdendaModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\DeleteAdendaModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\DeleteAdendaModal.tsx",
+              "RelativeToolTip": "src\\components\\DeleteAdendaModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:46:08.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConvenioDetail.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ConvenioDetail.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ConvenioDetail.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ConvenioDetail.tsx",
+              "RelativeToolTip": "src\\components\\ConvenioDetail.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:59.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ConfigView.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ConfigView.tsx",
+              "RelativeDocumentMoniker": "src\\components\\ConfigView.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\ConfigView.tsx",
+              "RelativeToolTip": "src\\components\\ConfigView.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:55.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AssociateContactModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AssociateContactModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AssociateContactModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AssociateContactModal.tsx",
+              "RelativeToolTip": "src\\components\\AssociateContactModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:52.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AsientoDetailModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AsientoDetailModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AsientoDetailModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AsientoDetailModal.tsx",
+              "RelativeToolTip": "src\\components\\AsientoDetailModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:49.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AportacionDetailModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AportacionDetailModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AportacionDetailModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AportacionDetailModal.tsx",
+              "RelativeToolTip": "src\\components\\AportacionDetailModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:47.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AlarmDetailModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AlarmDetailModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AlarmDetailModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AlarmDetailModal.tsx",
+              "RelativeToolTip": "src\\components\\AlarmDetailModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:44.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AdvancedSearch.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AdvancedSearch.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AdvancedSearch.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AdvancedSearch.tsx",
+              "RelativeToolTip": "src\\components\\AdvancedSearch.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:33.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AdendaDetailModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AdendaDetailModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AdendaDetailModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AdendaDetailModal.tsx",
+              "RelativeToolTip": "src\\components\\AdendaDetailModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:45:26.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AddMemberCommissionModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AddMemberCommissionModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AddMemberCommissionModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AddMemberCommissionModal.tsx",
+              "RelativeToolTip": "src\\components\\AddMemberCommissionModal.tsx",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:44:51.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dashboard.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\Dashboard.tsx",
+              "RelativeDocumentMoniker": "src\\components\\Dashboard.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\Dashboard.tsx",
+              "RelativeToolTip": "src\\components\\Dashboard.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:44:06.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LandingSearch.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\LandingSearch.tsx",
+              "RelativeDocumentMoniker": "src\\components\\LandingSearch.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\LandingSearch.tsx",
+              "RelativeToolTip": "src\\components\\LandingSearch.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:43:10.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "postcss.config.js",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\postcss.config.js",
+              "RelativeDocumentMoniker": "postcss.config.js",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\postcss.config.js",
+              "RelativeToolTip": "postcss.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-21T08:41:05.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "convenio.service.ts",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\services\\convenio.service.ts",
+              "RelativeDocumentMoniker": "src\\services\\convenio.service.ts",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\services\\convenio.service.ts",
+              "RelativeToolTip": "src\\services\\convenio.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:28:23.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "useConvenioStore.ts",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\store\\useConvenioStore.ts",
+              "RelativeDocumentMoniker": "src\\store\\useConvenioStore.ts",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\store\\useConvenioStore.ts",
+              "RelativeToolTip": "src\\store\\useConvenioStore.ts",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:28:13.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "App.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\App.tsx",
+              "RelativeDocumentMoniker": "App.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\App.tsx",
+              "RelativeToolTip": "App.tsx",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:25:47.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "tailwind.config.js",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\tailwind.config.js",
+              "RelativeDocumentMoniker": "tailwind.config.js",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\tailwind.config.js",
+              "RelativeToolTip": "tailwind.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-21T08:25:42.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "types.ts",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\types.ts",
+              "RelativeDocumentMoniker": "types.ts",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\types.ts",
+              "RelativeToolTip": "types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:25:36.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\package.json",
+              "RelativeDocumentMoniker": "package.json",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\package.json",
+              "RelativeToolTip": "package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T08:24:09.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\tsconfig.json",
+              "RelativeDocumentMoniker": "tsconfig.json",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\tsconfig.json",
+              "RelativeToolTip": "tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T08:23:13.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "router.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\routes\\router.tsx",
+              "RelativeDocumentMoniker": "src\\routes\\router.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\routes\\router.tsx",
+              "RelativeToolTip": "src\\routes\\router.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:23:06.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AddLinkingModal.tsx",
+              "DocumentMoniker": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AddLinkingModal.tsx",
+              "RelativeDocumentMoniker": "src\\components\\AddLinkingModal.tsx",
+              "ToolTip": "C:\\CONVENIOS\\ULTIMA\\gestiondeconvenios-master (4)\\gestiondeconvenios-master\\frontend\\src\\components\\AddLinkingModal.tsx",
+              "RelativeToolTip": "src\\components\\AddLinkingModal.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-21T08:22:53.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 4,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
